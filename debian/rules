@@ -1,0 +1,13 @@
+#!/usr/bin/make -f
+
+export PYBUILD_NAME=certifi
+
+%:
+	dh $@ --with python3 --buildsystem=pybuild
+
+override_dh_auto_test:
+	# Upstream tests are packaging-policy integration tests.
+
+override_dh_fixperms:
+	dh_fixperms
+	find debian/python3-certifi -name '*.py' -type f -exec chmod 0644 {} +

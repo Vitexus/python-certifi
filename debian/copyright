@@ -1,0 +1,15 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: certifi
+Source: https://github.com/certifi/python-certifi
+
+Files: *
+Copyright: Kenneth Reitz
+License: MPL-2.0
+
+Files: debian/*
+Copyright: 2026 Vítězslav Dvořák <info@vitexsoftware.cz>
+License: MPL-2.0
+
+License: MPL-2.0
+ On Debian systems, the complete text of the Mozilla Public License, Version
+ 2.0 can be found in "/usr/share/common-licenses/MPL-2.0".

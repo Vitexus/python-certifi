@@ -1,0 +1,28 @@
+Source: python-certifi
+Section: python
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-python,
+ pybuild-plugin-pyproject,
+ python3-all,
+ python3-setuptools,
+Standards-Version: 4.7.0
+Homepage: https://github.com/certifi/python-certifi
+Vcs-Git: https://github.com/Vitexus/python-certifi.git
+Vcs-Browser: https://github.com/Vitexus/python-certifi
+Rules-Requires-Root: no
+
+Package: python3-certifi
+Architecture: all
+Depends:
+ ${misc:Depends},
+ ${python3:Depends},
+ ca-certificates,
+Breaks: python3-requests (<< 2.32)
+Description: Python package for Mozilla's CA bundle
+ Certifi provides the Mozilla certificate authority bundle for Python clients
+ that need a portable trust store.
+ .
+ This package provides the Python 3 library.
